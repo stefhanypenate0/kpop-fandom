@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ENHYPEN — KPop Chismes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header with logo -->
+  <header>
+    <div class="header-inner">
+      <!-- Put the generated logo file in the project folder as "kpop_chismes_logo.png" -->
+      <img id="site-logo" src="logo.png" alt="KPOP Chismes logo" />
+      <h1>ENHYPEN — KPOP CHISMES</h1>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#members">Members</a></li>
+        <li><a href="#debut">Debut</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <!-- About section (group image embedded from provided base64) -->
+    <section id="about" class="card">
+      <h2>About ENHYPEN</h2>
+      <figure>
+        <img
+          src="data:image/jpeg;base64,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"
+          alt="ENHYPEN group"
+        />
+        <figcaption>ENHYPEN group photo</figcaption>
+      </figure>
+
+      <p>
+        ENHYPEN, stylized as <strong>ENHYPEN</strong>, is a South Korean boy band formed by Belift Lab,
+        a subsidiary of HYBE. The group was formed in 2020 through the survival program <em>I-Land</em>.
+        It consists of seven members: Heeseung, Jay, Jake, Sunghoon, Sunoo, Jungwon, and Ni-Ki.
+      </p>
+      <p>
+        Official sources: <a href="https://beliftlab.com" target="_blank" rel="noopener">Belift Lab</a> |
+        <a href="https://www.hybecorp.com" target="_blank" rel="noopener">HYBE</a>
+      </p>
+    </section>
+
+    <!-- Members -->
+    <section id="members" class="card">
+      <h2>Members</h2>
+      <ul class="members-list">
+        <li>
+          <strong>Heeseung</strong> — 23 years old (born October 15, 2001). Born in South Korea.
+        </li>
+        <li>
+          <strong>Jay</strong> — 23 years old (born April 20, 2002). Born in Seattle, Washington, USA.
+        </li>
+        <li>
+          <strong>Jake</strong> — 22 years old (born November 15, 2002). Born in Brisbane, Australia.
+        </li>
+        <li>
+          <strong>Sunghoon</strong> — 22 years old (born December 8, 2002). Born in South Korea.
+        </li>
+        <li>
+          <strong>Sunoo</strong> — 22 years old (born June 24, 2003). Born in Suwon, Gyeonggi-do, South Korea.
+        </li>
+        <li>
+          <strong>Jungwon</strong> — 21 years old (born February 9, 2004). Born in South Korea.
+        </li>
+        <li>
+          <strong>Ni-Ki</strong> — 19 years old (born December 9, 2005). Born in Japan.
+        </li>
+      </ul>
+    </section>
+
+    <!-- Debut -->
+    <section id="debut" class="card">
+      <h2>Debut</h2>
+      <p>
+        ENHYPEN officially debuted in <strong>2020</strong> with the song <strong>"Given-Taken"</strong>,
+        the lead single of their first EP <em>Border: Day One</em>. The official release date was
+        <strong>November 30, 2020</strong>.
+      </p>
+    </section>
+
+    <!-- Contact and form -->
+    <section id="contact" class="card">
+      <h2>Contact / Fan Form</h2>
+      <form id="fanForm" novalidate>
+        <label for="name">Name:</label>
+        <input id="name" type="text" placeholder="Stefhany" required>
+
+        <label for="email">Email:</label>
+        <input id="email" type="email" placeholder="penatecortesstefhanymarcela@gmail.com" required>
+
+        <button type="submit">Submit</button>
+        <p id="formMessage" aria-live="polite"></p>
+      </form>
+
+      <button id="toggleBtn">Show / Hide Fandom Message</button>
+      <p id="hiddenMsg" class="hidden">Thank you for being an ENGENE — ENHYPEN’s fandom!</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>©  Made by Fhany 2025 KPOP CHISMES — ENHYPEN Fanpage</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
